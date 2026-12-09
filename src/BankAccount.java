@@ -17,7 +17,7 @@ public class BankAccount {
             System.out.println("Amount rejected");
         }else{
             balance +=number;
-            System.out.println("Deposit is successfull");
+            System.out.println("Deposit is successful");
         }
         return balance;
     }
@@ -34,5 +34,9 @@ public class BankAccount {
 
     public double getBalance(){
         return balance;
+    }
+
+    public String getAccountHolder(){
+        return accountHolder;
     }
 }
